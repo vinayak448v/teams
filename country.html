@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>country Page</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css" />
+
+
+
+<style>
+  /* Forces the 2-column grid */
+  .study-abroad-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    min-width: 350px !important;
+    padding: 10px !important;
+  }
+  
+  /* Forces the links and flags to align perfectly to the left */
+  .study-abroad-grid li a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    width: 100% !important;
+  }
+
+  /* Adds a neat space between the flag graphic and the country name */
+  .study-abroad-grid li a .fi {
+    margin-right: 10px !important; 
+  }
+</style>  
+</head>
+
+<body class="starter-page-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename">TEAMS ABROAD</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+        <li class="dropdown">
+  <a href="#"><span>Study Abroad</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+  <ul class="study-abroad-grid">
+    <li><a href="country.html"><span class="fi fi-ca"></span> Canada</a></li>
+    <li><a href="country.html"><span class="fi fi-au"></span> Australia</a></li>
+    <li><a href="country.html"><span class="fi fi-ie"></span> Ireland</a></li>
+    <li><a href="country.html"><span class="fi fi-de"></span> Germany</a></li>
+    <li><a href="country.html"><span class="fi fi-us"></span> United States</a></li>
+    <li><a href="country.html"><span class="fi fi-dk"></span> Denmark</a></li>
+    <li><a href="country.html"><span class="fi fi-bg"></span> Bulgaria</a></li>
+    <li><a href="country.html"><span class="fi fi-my"></span> Malaysia</a></li>
+    <li><a href="country.html"><span class="fi fi-ru"></span> Russia</a></li>
+    <li><a href="country.html"><span class="fi fi-sg"></span> Singapore</a></li>
+
+    <li><a href="country.html"><span class="fi fi-gb"></span> United Kingdom</a></li>
+    <li><a href="country.html"><span class="fi fi-nz"></span> New Zealand</a></li>
+    <li><a href="country.html"><span class="fi fi-se"></span> Sweden</a></li>
+    <li><a href="country.html"><span class="fi fi-ch"></span> Switzerland</a></li>
+    <li><a href="country.html"><span class="fi fi-it"></span> Italy</a></li>
+    <li><a href="country.html"><span class="fi fi-kr"></span> South Korea</a></li>
+    <li><a href="country.html"><span class="fi fi-fr"></span> France</a></li>
+    <li><a href="country.html"><span class="fi fi-nl"></span> Netherlands</a></li>
+    <li><a href="country.html"><span class="fi fi-ae"></span> UAE</a></li>
+    <li><a href="country.html"><span class="fi fi-ph"></span> Philippines</a></li>
+  </ul>
+</li>
+          <li><a href="#about">About</a></li>
+        
+          
+         
+          <li class="dropdown">
+            <a href="#"><span>Test Preparation</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">IELTS</a></li>
+              <li><a href="#">PTE</a></li>
+              <li><a href="#">TOEFL</a></li>
+              <li><a href="#">GRE</a></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <a href="#services"><span>Special Services</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="service-details.html">Student Services</a></li>
+              <li><a href="service-details.html">Value Added Services</a></li>
+              
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="index.html#about">Get Started</a>
+
+    </div>
+  </header>
+
+
+<main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container">
+        <h1>Study in Canada</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Study Destinations</a></li>
+            <li class="current">Study in Canada</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Destination Details Section -->
+    <section id="destination-details" class="destination-details section">
+
+      <div class="container">
+        <div class="row gy-5">
+
+          <!-- Left Column: Overview & Benefits -->
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+            <h2>Overview</h2>
+            <p>
+              Canada is a hugely popular choice as an overseas study destination for a host of reasons. From a secure environment to a first-rate education system, abundant opportunities to buzzing city life and picturesque locations, Canada offers everything you could possibly want from life and your international education.
+            </p>
+
+            <h3 class="mt-5 mb-3">Why Study in Canada?</h3>
+            <div class="row">
+              <div class="col-md-6">
+                <ul class="list-unstyled">
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> First-rate education system in the world</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Immigration-friendly country</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Large number of prestigious universities</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Low and competitive tuition fees</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Range of job-focused programmes with Co-op</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="list-unstyled">
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Strong growing economy with manpower shortage</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Opportunity to work part-time during studies</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Post-graduate work permits upon completion</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Nomination for Immigration under Provincial Nominee Programs</li>
+                  <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> Spouse accompaniment and work rights</li>
+                </ul>
+              </div>
+            </div>
+            
+            <div class="mt-4 p-4 bg-light rounded">
+              <h4 class="mb-3">Top Universities</h4>
+              <p class="mb-0">Learn from top-class universities abroad with expert assistance from <strong>Teams Aboard</strong>. We help you get admitted to the best universities tailored to your academic profile!</p>
+            </div>
+          </div>
+
+          <!-- Right Column: Quick Facts Sidebar -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-box p-4 rounded shadow-sm border">
+              <h4 class="mb-4"><i class="bi bi-info-circle text-primary me-2"></i> Quick Facts</h4>
+              
+              <div class="d-flex mb-3">
+                <i class="bi bi-bank fs-4 text-secondary me-3"></i>
+                <div>
+                  <h6 class="mb-1">Capital</h6>
+                  <p class="text-muted mb-0">Ottawa</p>
+                </div>
+              </div>
+
+              <div class="d-flex mb-3">
+                <i class="bi bi-mortarboard fs-4 text-secondary me-3"></i>
+                <div>
+                  <h6 class="mb-1">Universities</h6>
+                  <p class="text-muted mb-0">98+ Recognized Institutions</p>
+                </div>
+              </div>
+
+              <div class="d-flex mb-3">
+                <i class="bi bi-translate fs-4 text-secondary me-3"></i>
+                <div>
+                  <h6 class="mb-1">Official Languages</h6>
+                  <p class="text-muted mb-0">English, French</p>
+                </div>
+              </div>
+
+              <div class="d-flex mb-3">
+                <i class="bi bi-cash-coin fs-4 text-secondary me-3"></i>
+                <div>
+                  <h6 class="mb-1">Currency</h6>
+                  <p class="text-muted mb-0">Canadian Dollar (CAD$)</p>
+                </div>
+              </div>
+
+              <div class="d-flex mb-3">
+                <i class="bi bi-thermometer-half fs-4 text-secondary me-3"></i>
+                <div>
+                  <h6 class="mb-1">Climate</h6>
+                  <p class="text-muted mb-0">Subarctic in south, arctic in north</p>
+                </div>
+              </div>
+
+              <hr>
+
+              <div class="d-flex mb-3">
+                <i class="bi bi-map fs-4 text-secondary me-3"></i>
+                <div>
+                  <h6 class="mb-1">General Structure</h6>
+                  <p class="text-muted mb-0" style="font-size: 0.9rem;">Federation of ten provinces (Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland & Labrador, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) and three territories.</p>
+                </div>
+              </div>
+
+            </div>
+            
+            <div class="help-box d-flex flex-column justify-content-center align-items-center mt-4 p-4 text-center rounded shadow-sm bg-primary text-white">
+              <i class="bi bi-headset help-icon fs-1 mb-2"></i>
+              <h4 class="text-white">Plan Your Journey!</h4>
+              <p class="mb-3">Get expert counselling services from home or anywhere.</p>
+              <a href="#contact" class="btn btn-light rounded-pill px-4">Book E-Counselling</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Destination Details Section -->
+
+    <!-- Faq Section -->
+    <section class="faq-9 faq section light-background" id="faq">
+      <div class="container">
+        <!-- Section Title -->
+        <div class="section-title text-center mb-5" data-aos="fade-up">
+          <h2>Do you have Questions?</h2>
+          <p>Find answers to the most commonly asked questions about studying in Canada.</p>
+        </div><!-- End Section Title -->
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="200">
+            <div class="faq-container">
+
+              <div class="faq-item faq-active">
+                <h3>What are the requirements for admission into Canadian universities?</h3>
+                <div class="faq-content">
+                  <p>Each university in Canada has its own policy regarding admission requirements. You will need to contact each university directly (or let our experts handle it) for the specific requirements of the program you are interested in. Generally, you will need to have a high school diploma or equivalent, proof of English or French language proficiency (IELTS/TOEFL/PTE), and academic transcripts.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3>How can I apply for a study permit and what documents do I need?</h3>
+                <div class="faq-content">
+                  <p>To apply for a Canadian study permit, you need an acceptance letter from a Designated Learning Institution (DLI), a valid passport, and proof that you can support yourself financially (tuition plus living expenses). Our visa experts will guide you through the exact documentation and application process.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3>How can I work while studying or after graduating in Canada?</h3>
+                <div class="faq-content">
+                  <p>International students with a valid study permit can typically work up to 20 hours per week off-campus during regular academic sessions and full-time during scheduled breaks. After graduating from an eligible program, you can apply for a Post-Graduation Work Permit (PGWP) to gain valuable Canadian work experience.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3>How much does it cost to study in Canada and what are the funding sources?</h3>
+                <div class="faq-content">
+                  <p>Tuition fees in Canada are generally lower than in countries like the US or UK, ranging from CAD $15,000 to $35,000 per year depending on the program. Funding sources include university-specific scholarships, government bursaries, and educational loans. Our team assists in finding scholarships that match your profile.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+              <div class="faq-item">
+                <h3>How can I apply for permanent residency in Canada after my studies?</h3>
+                <div class="faq-content">
+                  <p>Canada is highly immigration-friendly. Programs like the Canadian Experience Class (under Express Entry) and various Provincial Nominee Programs (PNPs) allow international graduates with Canadian work experience to transition smoothly to permanent residency.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Faq Section -->
+
+  </main>
+
+   
+ <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Teams Aboard</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>MG Road</p>
+            <p>Thiruvananthapuram, Kerala, India</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+91 98765 43210</span></p>
+            <p><strong>Email:</strong> <span>info@teamsaboard.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Career Counseling</a></li>
+            <li><a href="#">University Admissions</a></li>
+            <li><a href="#">Visa Assistance</a></li>
+            <li><a href="#">Scholarship Help</a></li>
+            <li><a href="#">Pre-Departure Support</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Top Destinations</h4>
+          <ul>
+            <li><a href="#">Study in UK</a></li>
+            <li><a href="#">Study in Canada</a></li>
+            <li><a href="#">Study in Australia</a></li>
+            <li><a href="#">Study in USA</a></li>
+            <li><a href="#">Study in Germany</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Test Prep</h4>
+          <ul>
+            <li><a href="#">IELTS Coaching</a></li>
+            <li><a href="#">TOEFL Coaching</a></li>
+            <li><a href="#">PTE Coaching</a></li>
+            <li><a href="#">GRE Preparation</a></li>
+            <li><a href="#">Free Mock Tests</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Teams Aboard</strong> <span>All Rights Reserved</span></p>
+     <div class="credits">
+        
+        Designed by <a href="#">Vin</a> Distributed By <a href="#">Vin</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
