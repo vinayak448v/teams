@@ -27,7 +27,6 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
- 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css" />
 
 <style>
@@ -52,10 +51,88 @@
   .study-abroad-grid li a .fi {
     margin-right: 10px !important; 
   }
+
+  /* Custom styling for the promo modal to make it look clean */
+  #promoModal .modal-content {
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+  }
+  #promoModal .btn-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+    background-color: white;
+    opacity: 0.8;
+    border-radius: 50%;
+    padding: 10px;
+  }
 </style>
 </head>
 
 <body class="index-page">
+
+  <!-- PROMO CAROUSEL POPUP MODAL -->
+  <div class="modal fade" id="promoModal" tabindex="-1" aria-labelledby="promoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content shadow-lg">
+        <!-- Close Button overlaid on top -->
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        
+        <div class="modal-body p-0">
+          <!-- Bootstrap Carousel -->
+          <div id="promoAdCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-inner">
+              
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <!-- Replace src with your actual promotion image -->
+                <img src="https://placehold.co/800x450/0d6efd/FFF?text=Study+in+Canada\nOn-Spot+Admissions" class="d-block w-100" alt="Promo 1">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded mb-4">
+                  <h5>Upcoming Canada Education Fair!</h5>
+                  <p>Meet university delegates live this weekend and secure conditional offers.</p>
+                  <a href="#contact" class="btn btn-primary btn-sm" onclick="bootstrap.Modal.getInstance(document.getElementById('promoModal')).hide();">Book Your Seat</a>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <img src="https://placehold.co/800x450/198754/FFF?text=Exclusive+Scholarships" class="d-block w-100" alt="Promo 2">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded mb-4">
+                  <h5>Get up to 50% Scholarships!</h5>
+                  <p>Apply for UK and Australian Universities for the upcoming intake.</p>
+                  <a href="#contact" class="btn btn-success btn-sm" onclick="bootstrap.Modal.getInstance(document.getElementById('promoModal')).hide();">Claim Now</a>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item">
+                <img src="https://placehold.co/800x450/dc3545/FFF?text=Free+IELTS+Coaching" class="d-block w-100" alt="Promo 3">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded mb-4">
+                  <h5>Free IELTS & PTE Coaching</h5>
+                  <p>Register with Teams Aboard today and get your test preparation completely free.</p>
+                  <a href="#contact" class="btn btn-danger btn-sm" onclick="bootstrap.Modal.getInstance(document.getElementById('promoModal')).hide();">Register Today</a>
+                </div>
+              </div>
+
+            </div>
+            
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#promoAdCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#promoAdCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /PROMO CAROUSEL POPUP MODAL -->
 
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
@@ -136,14 +213,9 @@
         <div class="row align-items-center">
           <div class="col-lg-6">
             <div class="hero-content" data-aos="fade-up" data-aos-delay="200">
-              <!-- <div class="company-badge mb-4">
-                <i class="bi bi-gear-fill me-2"></i>
-                Working for your success
-              </div> -->
 
               <h1 class="mb-4">
                 Study Abroad<br>
-                      <!-- <br> -->
                 <span class="accent-text">In The Best Global Institutions</span>
               </h1>
 
@@ -887,6 +959,18 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+
+  <!-- Automatically trigger the Modal 1 seconds after the page loads -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(function() {
+        var myPromoModal = new bootstrap.Modal(document.getElementById('promoModal'), {
+          keyboard: true
+        });
+        myPromoModal.show();
+      }, 1000); // 1000 ms = 1 seconds delay
+    });
+  </script>
 
 </body>
 
